@@ -146,5 +146,3 @@ Bug reports, feature suggestions and pull requests are welcome.
 ## License
 
 Night Reader is distributed under the [Apache License 2.0](LICENSE). See the license for terms governing use, modification and distribution.
-
-**Maintainer:** [Venkata Suresh Babu](https://github.com/Venkata-Suresh-Babu)
