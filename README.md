@@ -4,23 +4,25 @@
 
 Night Reader is a native, open-source Android PDF reader designed for comfortable nighttime reading. It combines full colour inversion, adaptive dark themes, a minimal reading interface, and locally stored reading tools. The application does not require an account or an internet connection.
 
-[![Version](https://img.shields.io/badge/version-0.3.0--preview-7063B8)](downloads/Night_Reader_v0.3.0_preview.apk)
+[![Version](https://img.shields.io/badge/version-0.3.1--preview-7063B8)](downloads/Night_Reader.apk)
 [![Android](https://img.shields.io/badge/android-15%2B-3DDC84)](#requirements)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
 [![Privacy](https://img.shields.io/badge/privacy-offline-2E7D32)](#privacy)
 
 ## Download
 
-**[Download Night Reader v0.3.0 preview (APK)](https://github.com/Venkata-Suresh-Babu/Night-reader-android-application/raw/refs/heads/main/downloads/Night_Reader_v0.3.0_preview.apk)**
+**[Download Night Reader APK for Android](https://github.com/Venkata-Suresh-Babu/Night-reader-android-application/raw/refs/heads/main/downloads/Night_Reader.apk)**
 
-This is a development preview for **Android 15 (API 35) or newer**, not a Google Play release. Verify the file against [SHA-256 checksums](downloads/SHA256SUMS) if desired.
+The direct download above works in mobile browsers and points to the latest signed APK, named `Night_Reader.apk`. This is a development preview for **Android 15 (API 35) or newer**, not a Google Play release. The installed app and launcher icon are named **Night Reader**, with the build version tracked separately (currently 0.3.1-preview). Verify the file against [SHA-256 checksums](downloads/SHA256SUMS) if desired.
 
-1. Download the APK on your Android device.
+1. On your Android phone, tap the direct APK link above. If the GitHub mobile app opens a file preview instead, open the link in Chrome or another browser and download the APK.
 2. Open the file. If Android prompts for permission to install from this source, review the prompt and allow it only for the app you used to download the file.
 3. Open Night Reader, select **Open PDF**, and choose a local document.
 4. Tap the PDF to reveal or hide reading controls. Use the overflow menu for appearance and reading tools.
 
-The provided APK shares the package ID and development signing certificate of the previously distributed v0.2 preview, so it can update that build without intentionally clearing its local library. The earlier v0.1 preview used a different package ID and remains separate.
+The provided APK shares the package ID and development signing certificate of the previously distributed v0.2 and v0.3 previews, and has a higher version code. Install it over those builds without uninstalling them so the local library is retained. The earlier v0.1 preview used a different package ID and remains separate.
+
+Previous build: [v0.3.0 preview](downloads/Night_Reader_v0.3.0_preview.apk).
 
 ## Interface previews
 
@@ -36,7 +38,7 @@ The provided APK shares the package ID and development signing certificate of th
 
 ## Features
 
-| Area | Available in v0.3 |
+| Area | Available in v0.3.1 |
 | --- | --- |
 | Reading themes | Invert, Intelligent, AMOLED, Slate, Sepia and Original |
 | Intelligent dark mode | Adapts neutral paper and text while attempting to retain original image and diagram colours |

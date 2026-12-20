@@ -12,6 +12,7 @@ captures/
 # Build artifacts and signing materials (never commit private keys).
 *.apk
 !downloads/Night_Reader_v0.3.0_preview.apk
+!downloads/Night_Reader.apk
 *.aab
 *.idsig
 *.keystore

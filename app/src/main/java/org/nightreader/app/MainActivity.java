@@ -360,7 +360,7 @@ public class MainActivity extends Activity implements ReaderPage.Host {
         s.divider();
         s.item(GlyphView.Icon.FILE,"Privacy",null,()->alert("Your files stay private","PDFs are copied into app-private storage. No account, ads, internet permission, analytics, or cloud sync. Export requires choosing a destination."));
         s.item(GlyphView.Icon.FILE,"Open demo PDF",null,this::demo);
-        s.item(GlyphView.Icon.FILE,"About Night Reader","0.3",()->alert("Night Reader · 0.3 preview","Android 15+ offline reader. Invert changes all colours; Intelligent mode estimates image areas. OCR is not included. Highlights and bookmarks are saved locally; PDF export is flattened. Speech needs an installed offline voice. Translation is a starter glossary."));
+        s.item(GlyphView.Icon.FILE,"About Night Reader","0.3.1",()->alert("Night Reader · 0.3.1 preview","Android 15+ offline reader. Invert changes all colours; Intelligent mode estimates image areas. OCR is not included. Highlights and bookmarks are saved locally; PDF export is flattened. Speech needs an installed offline voice. Translation is a starter glossary."));
         s.show();
     }
     @Override public void onConfigurationChanged(Configuration c){super.onConfigurationChanged(c);if(book!=null&&engine!=null)showReader();else showHome();}
