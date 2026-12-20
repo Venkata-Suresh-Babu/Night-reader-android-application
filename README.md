@@ -11,7 +11,9 @@ Night Reader is a native, open-source Android PDF reader designed for comfortabl
 
 ## Download
 
-**[Download Night Reader APK for Android](https://github.com/Venkata-Suresh-Babu/Night-reader-android-application/raw/refs/heads/main/downloads/Night_Reader.apk)**
+[![Download Night Reader APK](https://img.shields.io/badge/Download%20Night%20Reader%20APK-2E7D32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Venkata-Suresh-Babu/Night-reader-android-application/raw/refs/heads/main/downloads/Night_Reader.apk)
+
+[Direct APK link](https://github.com/Venkata-Suresh-Babu/Night-reader-android-application/raw/refs/heads/main/downloads/Night_Reader.apk) · Android 15+
 
 The direct download above works in mobile browsers and points to the latest signed APK, named `Night_Reader.apk`. This is a development preview for **Android 15 (API 35) or newer**, not a Google Play release. The installed app and launcher icon are named **Night Reader**, with the build version tracked separately (currently 0.3.1-preview). Verify the file against [SHA-256 checksums](downloads/SHA256SUMS) if desired.
 
