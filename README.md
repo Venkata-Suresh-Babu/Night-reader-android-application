@@ -22,9 +22,7 @@ The direct download above works in mobile browsers and points to the latest sign
 3. Open Night Reader, select **Open PDF**, and choose a local document.
 4. Tap the PDF to reveal or hide reading controls. Use the overflow menu for appearance and reading tools.
 
-The provided APK shares the package ID and development signing certificate of the previously distributed v0.2 and v0.3 previews, and has a higher version code. Install it over those builds without uninstalling them so the local library is retained. The earlier v0.1 preview used a different package ID and remains separate.
-
-Previous build: [v0.3.0 preview](downloads/Night_Reader_v0.3.0_preview.apk).
+The provided APK shares the package ID and development signing certificate of the previously distributed v0.2 and v0.3 previews, and has a higher version code. Install it over those builds without uninstalling them so the local library is retained.
 
 ## Interface previews
 
