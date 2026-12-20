@@ -1,0 +1,29 @@
+# Android / Gradle
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+.cxx/
+.externalNativeBuild/
+captures/
+.DS_Store
+
+# Build artifacts and signing materials (never commit private keys).
+*.apk
+!downloads/Night_Reader_v0.3.0_preview.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.nightreader-signing/
+keystore.properties
+signing.properties
+
+# Local documents, app exports and temporary files
+*.pdf
+*.log
+*.tmp
